@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaghloul Restaurant | Order Online</title>
+  <meta name="description" content="Zaghloul Restaurant in Saskatchewan S0J 2B0, Canada. Order online, login, checkout, and manage orders.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap topbar__inner">
+      <span>Saskatchewan S0J 2B0, Canada</span>
+      <span>Open - closes 8:06 pm - Dine-in available</span>
+    </div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#home" aria-label="Zaghloul Restaurant home">
+        <span class="brand__mark">Z</span>
+        <span>Zaghloul Restaurant<small>4.6 rating from 7 reviews</small></span>
+      </a>
+      <nav class="nav__links" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <button class="link-button" type="button" data-admin-open>Admin</button>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn only-mobile" type="button" aria-label="Open menu" data-scroll="#menu"><span class="hamburger"></span></button>
+        <button class="btn btn--light login-button" type="button" data-auth-open>Login</button>
+        <button class="icon-btn" type="button" aria-label="Open admin dashboard" data-admin-open>A</button>
+        <button class="icon-btn" type="button" aria-label="Open cart" data-cart-open>
+          <span class="cart-icon"></span>
+          <span class="badge" data-cart-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <div>
+          <p class="eyebrow">Restaurant in Saskatchewan</p>
+          <h1>Zaghloul Restaurant</h1>
+          <p class="hero__copy">Fresh plates, calm ordering, and a checkout flow that supports card, cryptocurrency, and bank transfer payments.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#menu">Order now</a>
+            <a class="btn btn--light" href="#contact">Get directions</a>
+          </div>
+        </div>
+        <aside class="hero__panel">
+          <strong>4.6/5</strong>
+          <span>Based on 7 reviews</span>
+          <span>Dine-in available</span>
+          <span>Open until 8:06 pm</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div class="wrap facts">
+        <article><b>Location</b><span>Saskatchewan S0J 2B0, Canada</span></article>
+        <article><b>Service</b><span>Dine-in and online ordering</span></article>
+        <article><b>Rating</b><span>4.6 average from 7 reviews</span></article>
+        <article><b>Checkout</b><span>Card, crypto, or bank transfer</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Online menu</p>
+            <h2>Choose your meal</h2>
+            <p>Search, filter, add items to cart, and place a demo order.</p>
+          </div>
+          <label class="field field--search">
+            <span>Search menu</span>
+            <input id="menu-search" type="search" placeholder="Search dishes">
+          </label>
+        </div>
+        <div class="toolbar">
+          <div class="tabs" data-category-tabs>
+            <button class="tab is-active" type="button" data-category="all">All</button>
+            <button class="tab" type="button" data-category="grill">Grill</button>
+            <button class="tab" type="button" data-category="wraps">Wraps</button>
+            <button class="tab" type="button" data-category="sides">Sides</button>
+            <button class="tab" type="button" data-category="drinks">Drinks</button>
+          </div>
+          <button class="btn btn--light" type="button" data-cart-open>View cart</button>
+        </div>
+        <div class="grid menu-grid" data-menu-grid></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="about">
+      <div class="wrap split">
+        <div class="photo-grid">
+          <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=900&q=80" alt="Grilled meat platter">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=80" alt="Fresh flatbread meal">
+        </div>
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Good food, quick service, easy ordering.</h2>
+          <p class="lead">Guests describe Zaghloul Restaurant as a place with nice food and good service. This website adds the practical pieces: login, sign up, cart, checkout, and admin management.</p>
+          <ul class="checks">
+            <li>Public listing rating: 4.6 from 7 reviews</li>
+            <li>Restaurant service: dine-in available</li>
+            <li>Location: Saskatchewan S0J 2B0, Canada</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Reviews</p>
+            <h2>Guest feedback</h2>
+            <p>Based on the details you provided from the listing.</p>
+          </div>
+          <button class="btn btn--light" type="button" data-review-focus>Write a review</button>
+        </div>
+        <div class="grid review-grid" data-review-grid></div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">Contact and directions</p>
+          <h2>Plan your visit</h2>
+          <p class="lead">No phone number or official website was included in the listing details, so this demo uses a contact form.</p>
+          <div class="info-card">
+            <b>Zaghloul Restaurant</b>
+            <span>Saskatchewan S0J 2B0, Canada</span>
+            <span>Open - closes 8:06 pm</span>
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Zaghloul%20Restaurant%20Saskatchewan%20S0J%202B0%20Canada" target="_blank" rel="noreferrer">Open directions</a>
+          </div>
+        </div>
+        <form class="panel" data-contact-form>
+          <div class="form-grid">
+            <label class="field"><span>Name</span><input name="name" type="text" required></label>
+            <label class="field"><span>Email</span><input name="email" type="email" required></label>
+            <label class="field field--full"><span>Topic</span><select name="topic"><option>General question</option><option>Dine-in visit</option><option>Order support</option><option>Review feedback</option></select></label>
+            <label class="field field--full"><span>Message</span><textarea name="message" required></textarea></label>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <p class="success" data-contact-success>Message saved locally for this demo.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section checkout-view" id="checkout" data-checkout-view>
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Checkout</p>
+            <h2>Complete your order</h2>
+            <p>This is a working demo flow. It saves orders locally and does not process real money.</p>
+          </div>
+        </div>
+        <form class="checkout-layout" data-checkout-form>
+          <div>
+            <section class="panel panel--paper">
+              <h3>Customer details</h3>
+              <div class="form-grid">
+                <label class="field"><span>First name</span><input id="first-name" name="firstName" type="text" required></label>
+                <label class="field"><span>Last name</span><input id="last-name" name="lastName" type="text" required></label>
+                <label class="field"><span>Email</span><input id="checkout-email" name="email" type="email" required></label>
+                <label class="field"><span>Phone</span><input name="phone" type="tel" required></label>
+              </div>
+            </section>
+            <section class="panel panel--paper">
+              <h3>Fulfillment</h3>
+              <div class="form-grid">
+                <label class="field"><span>Order type</span><select name="fulfillment"><option>Pickup</option><option>Dine-in preorder</option></select></label>
+                <label class="field"><span>Time</span><select name="pickupTime"><option>As soon as possible</option><option>In 30 minutes</option><option>In 45 minutes</option><option>In 1 hour</option></select></label>
+                <label class="field field--full"><span>Order notes</span><textarea name="notes" placeholder="Allergies, spice level, or pickup notes"></textarea></label>
+              </div>
+            </section>
+            <section class="panel panel--paper">
+              <h3>Payment method</h3>
+              <div class="payment-options">
+                <label><input type="radio" name="paymentMethod" value="Card" checked> <span>Card</span></label>
+                <label><input type="radio" name="paymentMethod" value="Cryptocurrency"> <span>Cryptocurrency</span></label>
+                <label><input type="radio" name="paymentMethod" value="Bank transfer"> <span>Bank transfer</span></label>
+              </div>
+              <div class="payment-box is-active" data-payment-box="Card">
+                <div class="form-grid">
+                  <label class="field field--full"><span>Name on card</span><input name="cardName" type="text" data-card-required required></label>
+                  <label class="field field--full"><span>Card number</span><input id="card-number" name="cardNumber" type="text" inputmode="numeric" maxlength="19" placeholder="4242 4242 4242 4242" data-card-required required></label>
+                  <label class="field"><span>Expiry</span><input id="card-expiry" name="cardExpiry" type="text" maxlength="5" placeholder="MM/YY" data-card-required required></label>
+                  <label class="field"><span>CVC</span><input id="card-cvc" name="cardCvc" type="text" inputmode="numeric" maxlength="4" data-card-required required></label>
+                </div>
+              </div>
+              <div class="payment-box" data-payment-box="Cryptocurrency">
+                <p class="notice">Send USDT or BTC equivalent after placing the order. Demo wallet: <b>ZGHL-CRYPTO-DEMO-2026</b></p>
+                <label class="field"><span>Transaction hash</span><input name="cryptoHash" type="text" placeholder="Optional for demo"></label>
+              </div>
+              <div class="payment-box" data-payment-box="Bank transfer">
+                <div class="notice bank-notice">
+                  <span><b>Bank:</b> Zaghloul Demo Bank</span>
+                  <span><b>Account:</b> <strong data-account-number>1029384756</strong></span>
+                  <button class="small-btn" type="button" data-copy-account="1029384756">Copy account number</button>
+                  <span>Reference: your order ID after checkout.</span>
+                </div>
+                <label class="field"><span>Transfer reference</span><input name="bankReference" type="text" placeholder="Optional for demo"></label>
+              </div>
+            </section>
+          </div>
+          <aside class="order-card">
+            <h3>Order summary</h3>
+            <div class="summary-list" data-checkout-items></div>
+            <div class="totals" data-checkout-totals></div>
+            <button class="btn btn--wide" type="submit">Place order</button>
+            <p class="success" data-order-success></p>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-view" id="admin" data-admin-dashboard>
+      <div class="wrap">
+        <div class="admin-head">
+          <div>
+            <p class="eyebrow">Admin dashboard</p>
+            <h2>Restaurant control center</h2>
+            <p>Manage demo orders, menu items, reviews, and restaurant status.</p>
+          </div>
+          <button class="btn btn--light" type="button" data-admin-logout>Logout admin</button>
+        </div>
+        <div class="admin-stats" data-admin-stats></div>
+        <div class="admin-tabs">
+          <button class="tab is-active" type="button" data-admin-tab="orders">Orders</button>
+          <button class="tab" type="button" data-admin-tab="menu">Menu</button>
+          <button class="tab" type="button" data-admin-tab="reviews">Reviews</button>
+          <button class="tab" type="button" data-admin-tab="settings">Settings</button>
+        </div>
+        <div class="admin-panel is-active" data-admin-panel="orders">
+          <div class="admin-list" data-admin-orders></div>
+        </div>
+        <div class="admin-panel" data-admin-panel="menu">
+          <form class="panel panel--paper" data-admin-menu-form>
+            <h3>Add menu item</h3>
+            <div class="form-grid">
+              <label class="field"><span>Name</span><input name="name" required></label>
+              <label class="field"><span>Price CAD</span><input name="price" type="number" min="1" step="0.01" required></label>
+              <label class="field"><span>Category</span><select name="category"><option value="grill">Grill</option><option value="wraps">Wraps</option><option value="sides">Sides</option><option value="drinks">Drinks</option></select></label>
+              <label class="field"><span>Image URL</span><input name="image" placeholder="Optional"></label>
+              <label class="field field--full"><span>Description</span><textarea name="description" required></textarea></label>
+            </div>
+            <button class="btn" type="submit">Add item</button>
+          </form>
+          <div class="admin-list" data-admin-menu></div>
+        </div>
+        <div class="admin-panel" data-admin-panel="reviews">
+          <form class="panel panel--paper" data-admin-review-form>
+            <h3>Add review</h3>
+            <div class="form-grid">
+              <label class="field"><span>Name</span><input name="name" required></label>
+              <label class="field"><span>Rating</span><select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></label>
+              <label class="field field--full"><span>Comment</span><textarea name="comment" required></textarea></label>
+            </div>
+            <button class="btn" type="submit">Add review</button>
+          </form>
+          <div class="admin-list" data-admin-reviews></div>
+        </div>
+        <div class="admin-panel" data-admin-panel="settings">
+          <form class="panel panel--paper" data-admin-settings-form>
+            <h3>Restaurant settings</h3>
+            <div class="form-grid">
+              <label class="field"><span>Open status</span><select name="status"><option>Open</option><option>Closed</option><option>Busy</option></select></label>
+              <label class="field"><span>Closing time</span><input name="closingTime" value="8:06 pm"></label>
+              <label class="field field--full"><span>Announcement</span><input name="announcement" placeholder="Shown in the dashboard only"></label>
+            </div>
+            <button class="btn" type="submit">Save settings</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer__inner">
+      <span>&copy; 2026 Zaghloul Restaurant. Demo website.</span>
+      <span>Saskatchewan S0J 2B0, Canada</span>
+    </div>
+  </footer>
+
+  <section class="drawer" aria-hidden="true" data-cart-drawer>
+    <div class="overlay" data-cart-close></div>
+    <aside class="drawer__panel" aria-label="Shopping cart">
+      <div class="drawer__head">
+        <h2>Your cart</h2>
+        <button class="icon-btn" type="button" aria-label="Close cart" data-cart-close>X</button>
+      </div>
+      <div class="cart-list" data-cart-list></div>
+      <div class="drawer__foot">
+        <div class="totals" data-cart-totals></div>
+        <button class="btn btn--wide" type="button" data-checkout-open>Checkout</button>
+      </div>
+    </aside>
+  </section>
+
+  <section class="modal auth-modal" aria-hidden="true" data-auth-modal>
+    <div class="overlay" data-auth-close></div>
+    <div class="auth-shell" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <aside class="auth-brand">
+        <span class="brand__mark">Z</span>
+        <h2>Zaghloul Restaurant</h2>
+        <p>Sign in to save your details, return to checkout faster, and track your demo orders.</p>
+        <strong>Secure access</strong>
+      </aside>
+      <div class="auth-card">
+        <button class="auth-close" type="button" aria-label="Close login" data-auth-close>X</button>
+        <h2 id="auth-title">Welcome back</h2>
+        <p>Use your account details to continue.</p>
+        <div class="auth-tabs">
+          <button class="auth-tab is-active" type="button" data-auth-tab="login">Login</button>
+          <button class="auth-tab" type="button" data-auth-tab="signup">Sign up</button>
+        </div>
+        <form class="auth-form is-active" data-auth-form="login">
+          <label class="field"><span>Email address</span><input id="login-email" type="email" required></label>
+          <label class="field"><span>Password</span><input id="login-password" type="password" required></label>
+          <button class="btn btn--wide" type="submit">Login</button>
+        </form>
+        <form class="auth-form" data-auth-form="signup">
+          <label class="field"><span>Full name</span><input id="signup-name" type="text" required></label>
+          <label class="field"><span>Email address</span><input id="signup-email" type="email" required></label>
+          <label class="field"><span>Password</span><input id="signup-password" type="password" minlength="6" required></label>
+          <button class="btn btn--wide" type="submit">Create account</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="modal" aria-hidden="true" data-admin-modal>
+    <div class="overlay" data-admin-close></div>
+    <div class="admin-login" role="dialog" aria-modal="true" aria-labelledby="admin-login-title">
+      <button class="auth-close" type="button" aria-label="Close admin login" data-admin-close>X</button>
+      <p class="eyebrow">Admin login</p>
+      <h2 id="admin-login-title">Dashboard access</h2>
+      <p>Demo credentials: admin@zaghloul.ca / admin123</p>
+      <form data-admin-login-form>
+        <label class="field"><span>Email</span><input name="email" type="email" required></label>
+        <label class="field"><span>Password</span><input name="password" type="password" required></label>
+        <button class="btn btn--wide" type="submit">Open dashboard</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
